@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMatrix + Gladio</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: black;
+      font-family: monospace;
+    }
+    h1 {
+      text-align: center;
+      margin-top: 15%;
+      color: red;
+      text-shadow: 0 0 20px red, 0 0 40px red;
+      font-size: 3rem;
+      letter-spacing: 3px;
+      position: relative;
+      z-index: 1;
+    }
+    button {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 10px 20px;
+      background: red;
+      color: white;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 0 10px red;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <h1>ÜSTAD BERKAY</h1>
+
+  <!-- YouTube video gizli -->
+  <div style="display:none;">
+    <iframe 
+      id="ytplayer"
+      src="https://www.youtube.com/embed/F6VLbqzj7hs?enablejsapi=1&mute=1&autoplay=1&loop=1&playlist=F6VLbqzj7hs" 
+      frameborder="0" 
+      allow="autoplay"
+    ></iframe>
+  </div>
+
+  <!-- Ses Aç Butonu -->
+  <button onclick="unmuteVideo()">🔊 Müziği Aç</button>
+
+  <script>
+    function unmuteVideo() {
+      const iframe = document.getElementById("ytplayer");
+      // Sesli başlatmak için mute=0 parametresi ekleniyor
+      iframe.src = "https://www.youtube.com/embed/F6VLbqzj7hs?autoplay=1&loop=1&playlist=F6VLbqzj7hs";
+    }
+  </script>
+</body>
+</html>
